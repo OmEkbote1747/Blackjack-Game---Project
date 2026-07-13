@@ -1,0 +1,30 @@
+1. Card Values
+Numbered Cards (2-10): Worth their face value (e.g., a 7 of hearts is worth 7).
+Face Cards (Jacks, Queens, Kings): Worth 10 points each.
+Aces: Can count as either 1 or 11, whichever is more beneficial to your hand.
+
+2. The Setup and "Natural Blackjack"
+The Deal: You and the other players are dealt two cards face-up. The dealer also receives two cards, but typically one is face-up (the "upcard") and one is face-down (the "hole card").
+Blackjack: If your initial two cards are an Ace and any 10-value card, you have a "Natural Blackjack".
+This is the strongest hand in the game. It usually pays out at 3:2 (or one-and-a-half times your original bet) immediately, unless the dealer also has a blackjack.
+
+3. Player Decisions
+If you don't have a natural blackjack, you take your turn first and have several options to improve your hand:
+Hit: Ask the dealer for another card to get closer to 21. You can hit multiple times, but if your total exceeds 21, you "bust" (automatically lose your bet).
+Stand: Keep your current hand and end your turn.
+Double Down: Double your original bet in exchange for taking exactly one more card. Your turn ends immediately after receiving that single card.
+Split: If your first two cards have the same value (e.g., two 8s), you can split them into two separate hands. This requires placing a second bet equal to your original bet. You then play both hands independently.
+Surrender: Available in some variations, this allows you to forfeit half your bet and immediately fold your hand before drawing more cards.
+
+4. The Dealer's Turn
+Once all players have acted, the dealer reveals their face-down hole card. The dealer must follow strict, predetermined rules:
+The dealer must hit if their hand totals 16 or less.
+The dealer must stand if their hand totals 17 or more.
+
+5. Winning and Losing
+After the dealer finishes their turn, the hands are compared:
+You win if your hand is higher than the dealer's without going over 21.
+You win if the dealer busts (exceeds 21) and you did not.
+You lose if your hand exceeds 21.
+You lose if the dealer's final hand is closer to 21 than yours.
+It is a tie (push) if you and the dealer have the exact same total. Neither side wins, and your original bet is returned to you.
